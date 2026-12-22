@@ -2,7 +2,7 @@ attrs==21.2.0
 Automat==20.2.0
 Babel==2.8.0
 bcrypt==3.2.0
-black==21.10b0
+black==26.10.1
 blinker==1.4
 certifi==2020.6.20
 cffi==2.0.0
