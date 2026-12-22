@@ -101,7 +101,7 @@ stevedore==5.7.0
 systemd-python==234
 tinyrpc==0.6
 tomli==1.2.2
-Twisted==22.1.0
+Twisted==26.10.0rc1
 typing-extensions==3.10.0.2
 ubuntu-drivers-common==0.0.0
 ubuntu-pro-client==8001
