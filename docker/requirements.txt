@@ -19,7 +19,7 @@ debtcollector==2.3.0
 distro==1.7.0
 distro-info==1.1+ubuntu0.2
 dnspython==2.8.0
-docutils==0.17.1
+docutils==0.23.1
 eventlet==0.40.4
 greenlet==3.3.2
 httplib2==0.20.2
