@@ -22,7 +22,7 @@ dnspython==2.8.0
 docutils==0.17.1
 eventlet==0.40.4
 greenlet==3.3.2
-httplib2==0.20.2
+httplib2==0.32.0
 hyperlink==21.0.0
 idna==3.3
 importlib-metadata==4.6.4
