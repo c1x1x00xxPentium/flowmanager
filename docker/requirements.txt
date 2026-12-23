@@ -38,7 +38,7 @@ keyring==23.5.0
 launchpadlib==1.10.16
 lazr.restfulclient==0.14.4
 lazr.uri==1.0.6
-lxml==6.0.2
+lxml==6.1.0
 MarkupSafe==2.0.1
 mininet==2.3.0
 monotonic==1.6
